@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 4 items
+
+../tests/test_outputs.py .F..                                            [100%]
+
+=================================== FAILURES ===================================
+_____________________________ test_total_requests ______________________________
+
+    def test_total_requests():
+        report = _load_report()
+        assert "total_requests" in report, "missing 'total_requests' key"
+>       assert report["total_requests"] == EXPECTED_TOTAL_REQUESTS, (
+            f"expected total_requests={EXPECTED_TOTAL_REQUESTS}, "
+            f"got {report['total_requests']!r}"
+        )
+E       AssertionError: expected total_requests=6, got -6
+E       assert -6 == 6
+
+/tests/test_outputs.py:32: AssertionError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_report_is_json_object
+PASSED ../tests/test_outputs.py::test_unique_ips
+PASSED ../tests/test_outputs.py::test_top_path
+FAILED ../tests/test_outputs.py::test_total_requests - AssertionError: expect...
+========================= 1 failed, 3 passed in 0.04s ==========================

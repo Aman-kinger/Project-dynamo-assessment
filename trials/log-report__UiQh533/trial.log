@@ -1,0 +1,3 @@
+Skipping image OS validation for hb__c6cc8bc7be09c39397baf323f2be1e15: docker inspect returned 1
+Collecting main service artifacts
+Trial log-report__UiQh533 failed: No reward file found at trials\log-report__UiQh533\verifier\reward.txt or trials\log-report__UiQh533\verifier\reward.json
